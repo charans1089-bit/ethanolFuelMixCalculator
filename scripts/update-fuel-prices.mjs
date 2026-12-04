@@ -110,6 +110,11 @@ async function fetchFuel(fuelCode) {
 
     if (!response.ok) {
         const errorText = await response.text();
+        if (response.status === 401) {
+            throw new Error(
+                'Apify authentication failed (401). Renew the APIFY_API_TOKEN GitHub secret with a valid Apify API token.'
+            );
+        }
         throw new Error(`Apify request failed (${response.status}): ${errorText.slice(0, 300)}`);
     }
 
