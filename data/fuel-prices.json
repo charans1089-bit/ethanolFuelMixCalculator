@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-05T07:37:08.346Z",
+  "generatedAt": "2026-12-05T17:08:59.129Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -38,8 +38,8 @@
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 19,
-    "avg": 4.777,
+    "count": 18,
+    "avg": 4.79,
     "min": 4.49,
     "max": 5.89,
     "stations": [
@@ -111,29 +111,6 @@
         "credit": 4.49,
         "creditPostedTime": "2026-12-04T17:21:08.538Z",
         "bestPrice": 4.49
-      },
-      {
-        "id": "172876",
-        "name": "Kroger",
-        "address": {
-          "line1": "23170 Michigan Ave",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48124"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4.6,
-        "ratingsCount": 676,
-        "priceUnit": "dollars_per_gallon",
-        "cash": null,
-        "cashPostedTime": null,
-        "credit": 4.54,
-        "creditPostedTime": "2026-12-03T14:16:06.227Z",
-        "bestPrice": 4.54
       },
       {
         "id": "108613",
@@ -228,29 +205,6 @@
         "bestPrice": 4.59
       },
       {
-        "id": "99496",
-        "name": "Mobil",
-        "address": {
-          "line1": "7954 Greenfield Rd",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126-1061"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4.2,
-        "ratingsCount": 52,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.69,
-        "cashPostedTime": "2026-12-05T02:59:26.664Z",
-        "credit": 4.79,
-        "creditPostedTime": "2026-12-05T02:59:26.601Z",
-        "bestPrice": 4.69
-      },
-      {
         "id": "98820",
         "name": "Mobil",
         "address": {
@@ -271,6 +225,29 @@
         "cashPostedTime": "2026-12-05T02:59:50.610Z",
         "credit": 4.79,
         "creditPostedTime": "2026-12-05T02:59:50.688Z",
+        "bestPrice": 4.69
+      },
+      {
+        "id": "99496",
+        "name": "Mobil",
+        "address": {
+          "line1": "7954 Greenfield Rd",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126-1061"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.2,
+        "ratingsCount": 52,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.69,
+        "cashPostedTime": "2026-12-05T02:59:26.664Z",
+        "credit": 4.79,
+        "creditPostedTime": "2026-12-05T02:59:26.601Z",
         "bestPrice": 4.69
       },
       {
@@ -482,5 +459,5 @@
       }
     ]
   },
-  "fingerprint": "ae60bbbc0ff2822532233264120efa15d6cf6b4ef368646757dc19eba3ef165a"
+  "fingerprint": "5f620215a8a11d4f869d3a2bb0644373d32e241600e4addecb1191756142dbac"
 }
