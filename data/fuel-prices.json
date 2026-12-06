@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-05T17:08:59.129Z",
+  "generatedAt": "2026-12-06T01:39:41.225Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -38,8 +38,8 @@
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 18,
-    "avg": 4.79,
+    "count": 17,
+    "avg": 4.772,
     "min": 4.49,
     "max": 5.89,
     "stations": [
@@ -109,7 +109,7 @@
         "cash": null,
         "cashPostedTime": null,
         "credit": 4.49,
-        "creditPostedTime": "2026-12-04T17:21:08.538Z",
+        "creditPostedTime": "2026-12-05T17:21:26.550Z",
         "bestPrice": 4.49
       },
       {
@@ -389,29 +389,6 @@
         "bestPrice": 4.89
       },
       {
-        "id": "37791",
-        "name": "Marathon",
-        "address": {
-          "line1": "1300 Southfield Fwy",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48124-4031"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 3.5,
-        "ratingsCount": 43,
-        "priceUnit": "dollars_per_gallon",
-        "cash": null,
-        "cashPostedTime": null,
-        "credit": 5.09,
-        "creditPostedTime": "2026-12-03T22:49:15.874Z",
-        "bestPrice": 5.09
-      },
-      {
         "id": "83820",
         "name": "Mobil",
         "address": {
@@ -459,5 +436,5 @@
       }
     ]
   },
-  "fingerprint": "5f620215a8a11d4f869d3a2bb0644373d32e241600e4addecb1191756142dbac"
+  "fingerprint": "d7dbbe695b3cd9ae71db1cb1e34e1f7f6581acb01c1d474dfa1de343fe71344b"
 }
