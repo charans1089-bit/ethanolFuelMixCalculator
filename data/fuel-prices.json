@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-07T07:58:20.749Z",
+  "generatedAt": "2026-12-07T21:49:12.027Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -38,8 +38,8 @@
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 15,
-    "avg": 4.737,
+    "count": 18,
+    "avg": 4.751,
     "min": 4.49,
     "max": 5.39,
     "stations": [
@@ -90,26 +90,26 @@
         "bestPrice": 4.49
       },
       {
-        "id": "94021",
-        "name": "Mobil",
+        "id": "172876",
+        "name": "Kroger",
         "address": {
-          "line1": "19309 Carlysle St",
+          "line1": "23170 Michigan Ave",
           "line2": "",
           "city": "Dearborn",
           "region": "MI",
-          "postalCode": "48124-3802"
+          "postalCode": "48124"
         },
         "distance": null,
         "distanceUnit": null,
         "latitude": null,
         "longitude": null,
-        "starRating": 4,
-        "ratingsCount": 75,
+        "starRating": 4.6,
+        "ratingsCount": 676,
         "priceUnit": "dollars_per_gallon",
         "cash": null,
         "cashPostedTime": null,
         "credit": 4.49,
-        "creditPostedTime": "2026-12-06T02:58:33.878Z",
+        "creditPostedTime": "2026-12-07T20:35:53.668Z",
         "bestPrice": 4.49
       },
       {
@@ -153,9 +153,32 @@
         "ratingsCount": 151,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.59,
-        "cashPostedTime": "2026-12-06T02:58:36.399Z",
+        "cashPostedTime": "2026-12-07T21:06:19.843Z",
         "credit": 4.69,
-        "creditPostedTime": "2026-12-07T03:01:41.575Z",
+        "creditPostedTime": "2026-12-07T21:06:19.968Z",
+        "bestPrice": 4.59
+      },
+      {
+        "id": "94021",
+        "name": "Mobil",
+        "address": {
+          "line1": "19309 Carlysle St",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48124-3802"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4,
+        "ratingsCount": 75,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.59,
+        "cashPostedTime": "2026-12-07T21:05:39.327Z",
+        "credit": 4.69,
+        "creditPostedTime": "2026-12-07T21:05:39.402Z",
         "bestPrice": 4.59
       },
       {
@@ -274,6 +297,29 @@
         "bestPrice": 4.69
       },
       {
+        "id": "94016",
+        "name": "Amoco",
+        "address": {
+          "line1": "2740 Monroe St",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48124-3018"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.3,
+        "ratingsCount": 293,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.89,
+        "cashPostedTime": "2026-12-07T21:11:19.612Z",
+        "credit": 4.99,
+        "creditPostedTime": "2026-12-07T21:11:19.682Z",
+        "bestPrice": 4.89
+      },
+      {
         "id": "71408",
         "name": "BP",
         "address": {
@@ -343,6 +389,29 @@
         "bestPrice": 4.89
       },
       {
+        "id": "89876",
+        "name": "BP",
+        "address": {
+          "line1": "2731 MONROE ST",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48124"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.2,
+        "ratingsCount": 131,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.99,
+        "cashPostedTime": "2026-12-07T21:09:52.239Z",
+        "credit": 5.09,
+        "creditPostedTime": "2026-12-07T21:09:52.333Z",
+        "bestPrice": 4.99
+      },
+      {
         "id": "83820",
         "name": "Mobil",
         "address": {
@@ -390,5 +459,5 @@
       }
     ]
   },
-  "fingerprint": "32c034bf107f68095107588355ac3fc7f0fe06bb89ed15a71bf7c3ba22d6a4db"
+  "fingerprint": "46b423e03caf7c2f9d184d68432834af168eed80fa8ece5778456ac4840095d7"
 }
