@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-08T23:29:52.117Z",
+  "generatedAt": "2026-12-09T11:10:52.507Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -29,9 +29,9 @@
         "ratingsCount": 15,
         "priceUnit": "dollars_per_gallon",
         "cash": 2.99,
-        "cashPostedTime": "2026-12-07T03:00:37.739Z",
+        "cashPostedTime": "2026-12-09T02:58:38.202Z",
         "credit": 2.99,
-        "creditPostedTime": "2026-12-08T02:58:12.549Z",
+        "creditPostedTime": "2026-12-09T02:58:38.296Z",
         "bestPrice": 2.99
       }
     ]
@@ -39,7 +39,7 @@
   "premium93": {
     "fuelCode": 3,
     "count": 22,
-    "avg": 4.799,
+    "avg": 4.797,
     "min": 4.39,
     "max": 5.59,
     "stations": [
@@ -84,9 +84,9 @@
         "ratingsCount": 29,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.49,
-        "cashPostedTime": "2026-12-08T02:59:16.538Z",
-        "credit": null,
-        "creditPostedTime": null,
+        "cashPostedTime": "2026-12-09T03:00:06.929Z",
+        "credit": 4.49,
+        "creditPostedTime": "2026-12-09T03:00:06.946Z",
         "bestPrice": 4.49
       },
       {
@@ -107,7 +107,7 @@
         "ratingsCount": 18,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.49,
-        "cashPostedTime": "2026-12-08T02:58:18.605Z",
+        "cashPostedTime": "2026-12-09T02:58:53.623Z",
         "credit": 4.59,
         "creditPostedTime": "2026-12-08T02:58:18.558Z",
         "bestPrice": 4.49
@@ -153,9 +153,9 @@
         "ratingsCount": 151,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.59,
-        "cashPostedTime": "2026-12-07T21:06:19.843Z",
+        "cashPostedTime": "2026-12-09T02:59:12.724Z",
         "credit": 4.69,
-        "creditPostedTime": "2026-12-07T21:06:19.968Z",
+        "creditPostedTime": "2026-12-09T02:59:12.708Z",
         "bestPrice": 4.59
       },
       {
@@ -176,9 +176,9 @@
         "ratingsCount": 52,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.59,
-        "cashPostedTime": "2026-12-08T02:58:36.020Z",
+        "cashPostedTime": "2026-12-09T02:58:53.155Z",
         "credit": 4.69,
-        "creditPostedTime": "2026-12-08T02:58:36.004Z",
+        "creditPostedTime": "2026-12-09T02:58:53.170Z",
         "bestPrice": 4.59
       },
       {
@@ -199,9 +199,9 @@
         "ratingsCount": 29,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.59,
-        "cashPostedTime": "2026-12-08T02:58:21.503Z",
+        "cashPostedTime": "2026-12-09T02:58:53.753Z",
         "credit": 4.59,
-        "creditPostedTime": "2026-12-08T02:58:21.456Z",
+        "creditPostedTime": "2026-12-09T02:58:53.722Z",
         "bestPrice": 4.59
       },
       {
@@ -245,9 +245,9 @@
         "ratingsCount": 12,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.59,
-        "cashPostedTime": "2026-12-08T02:58:39.239Z",
+        "cashPostedTime": "2026-12-09T02:58:53.295Z",
         "credit": 4.69,
-        "creditPostedTime": "2026-12-08T02:58:39.270Z",
+        "creditPostedTime": "2026-12-09T02:58:53.279Z",
         "bestPrice": 4.59
       },
       {
@@ -270,7 +270,7 @@
         "cash": 4.69,
         "cashPostedTime": "2026-12-08T02:58:34.751Z",
         "credit": 4.79,
-        "creditPostedTime": "2026-12-08T02:58:34.831Z",
+        "creditPostedTime": "2026-12-09T02:58:54.102Z",
         "bestPrice": 4.69
       },
       {
@@ -313,11 +313,34 @@
         "starRating": 4.2,
         "ratingsCount": 15,
         "priceUnit": "dollars_per_gallon",
-        "cash": null,
-        "cashPostedTime": null,
-        "credit": 4.69,
-        "creditPostedTime": "2026-12-08T02:58:12.534Z",
+        "cash": 4.69,
+        "cashPostedTime": "2026-12-09T02:58:38.217Z",
+        "credit": 4.79,
+        "creditPostedTime": "2026-12-09T02:58:38.202Z",
         "bestPrice": 4.69
+      },
+      {
+        "id": "71408",
+        "name": "BP",
+        "address": {
+          "line1": "10001 MICHIGAN AVE",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 3.9,
+        "ratingsCount": 157,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.85,
+        "cashPostedTime": "2026-12-09T03:00:16.062Z",
+        "credit": null,
+        "creditPostedTime": null,
+        "bestPrice": 4.85
       },
       {
         "id": "94016",
@@ -360,30 +383,7 @@
         "ratingsCount": 4,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.89,
-        "cashPostedTime": "2026-12-08T02:58:02.628Z",
-        "credit": null,
-        "creditPostedTime": null,
-        "bestPrice": 4.89
-      },
-      {
-        "id": "71408",
-        "name": "BP",
-        "address": {
-          "line1": "10001 MICHIGAN AVE",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 3.9,
-        "ratingsCount": 157,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.89,
-        "cashPostedTime": "2026-12-08T03:00:01.197Z",
+        "cashPostedTime": "2026-12-09T02:58:50.657Z",
         "credit": null,
         "creditPostedTime": null,
         "bestPrice": 4.89
@@ -406,9 +406,9 @@
         "ratingsCount": 247,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.89,
-        "cashPostedTime": "2026-12-08T03:00:15.118Z",
+        "cashPostedTime": "2026-12-09T03:00:17.146Z",
         "credit": 4.99,
-        "creditPostedTime": "2026-12-08T03:00:15.024Z",
+        "creditPostedTime": "2026-12-09T03:00:17.193Z",
         "bestPrice": 4.89
       },
       {
@@ -521,7 +521,7 @@
         "ratingsCount": 119,
         "priceUnit": "dollars_per_gallon",
         "cash": 5.39,
-        "cashPostedTime": "2026-12-07T03:01:51.005Z",
+        "cashPostedTime": "2026-12-09T03:00:05.535Z",
         "credit": 5.49,
         "creditPostedTime": "2026-12-08T02:59:29.039Z",
         "bestPrice": 5.39
@@ -551,5 +551,5 @@
       }
     ]
   },
-  "fingerprint": "7173c327cbc30722eff2b2dfa530d70e7ec1199f1d4d2c0e4bd80ef312ef0644"
+  "fingerprint": "3b79b8a0ce5de67a825738ce20d485d2696a5bbea0db84a2a90130d07c73becd"
 }
