@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-12T05:48:23.568Z",
+  "generatedAt": "2026-12-12T23:59:56.122Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -61,9 +61,9 @@
         "ratingsCount": 269,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.39,
-        "cashPostedTime": "2026-12-11T09:35:58.977Z",
+        "cashPostedTime": "2026-12-12T09:02:17.489Z",
         "credit": 4.49,
-        "creditPostedTime": "2026-12-11T09:35:59.040Z",
+        "creditPostedTime": "2026-12-12T09:02:17.596Z",
         "bestPrice": 4.39
       },
       {
@@ -182,29 +182,6 @@
         "bestPrice": 4.59
       },
       {
-        "id": "109064",
-        "name": "Mobil",
-        "address": {
-          "line1": "13551 W Warren Ave",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126-1418"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 3.7,
-        "ratingsCount": 29,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.59,
-        "cashPostedTime": "2026-12-12T02:58:55.370Z",
-        "credit": 4.59,
-        "creditPostedTime": "2026-12-12T02:58:55.353Z",
-        "bestPrice": 4.59
-      },
-      {
         "id": "99496",
         "name": "Mobil",
         "address": {
@@ -225,6 +202,29 @@
         "cashPostedTime": "2026-12-12T02:59:14.624Z",
         "credit": 4.59,
         "creditPostedTime": "2026-12-12T02:59:14.687Z",
+        "bestPrice": 4.59
+      },
+      {
+        "id": "109064",
+        "name": "Mobil",
+        "address": {
+          "line1": "13551 W Warren Ave",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126-1418"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 3.7,
+        "ratingsCount": 29,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.59,
+        "cashPostedTime": "2026-12-12T02:58:55.370Z",
+        "credit": 4.59,
+        "creditPostedTime": "2026-12-12T02:58:55.353Z",
         "bestPrice": 4.59
       },
       {
@@ -528,5 +528,5 @@
       }
     ]
   },
-  "fingerprint": "7549b9b471ee29dccda7cb9f400982bf37ab84a175eb5744efc418e0626529d8"
+  "fingerprint": "af71c8004fa7d0d1cabfdd674bf8eed44406e99c92bdb206bc5e6254c5adb72b"
 }
