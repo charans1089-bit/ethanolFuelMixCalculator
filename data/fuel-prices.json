@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-16T03:41:34.656Z",
+  "generatedAt": "2026-12-16T15:20:07.671Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -38,8 +38,8 @@
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 22,
-    "avg": 4.647,
+    "count": 20,
+    "avg": 4.653,
     "min": 4.19,
     "max": 5.39,
     "stations": [
@@ -136,29 +136,6 @@
         "bestPrice": 4.39
       },
       {
-        "id": "109274",
-        "name": "Marathon",
-        "address": {
-          "line1": "14243 Ford Rd",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126-3148"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 3.5,
-        "ratingsCount": 14,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.39,
-        "cashPostedTime": "2026-12-14T03:00:01.126Z",
-        "credit": 4.49,
-        "creditPostedTime": "2026-12-14T03:00:01.079Z",
-        "bestPrice": 4.39
-      },
-      {
         "id": "86112",
         "name": "BP",
         "address": {
@@ -201,7 +178,7 @@
         "cash": null,
         "cashPostedTime": null,
         "credit": 4.49,
-        "creditPostedTime": "2026-12-15T20:41:05.449Z",
+        "creditPostedTime": "2026-12-16T13:24:24.349Z",
         "bestPrice": 4.49
       },
       {
@@ -412,29 +389,6 @@
         "bestPrice": 4.69
       },
       {
-        "id": "81117",
-        "name": "Amoco",
-        "address": {
-          "line1": "23785 Michigan Ave",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48124"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4.5,
-        "ratingsCount": 232,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.79,
-        "cashPostedTime": "2026-12-14T03:02:24.171Z",
-        "credit": null,
-        "creditPostedTime": null,
-        "bestPrice": 4.79
-      },
-      {
         "id": "71408",
         "name": "BP",
         "address": {
@@ -544,12 +498,12 @@
         "ratingsCount": 119,
         "priceUnit": "dollars_per_gallon",
         "cash": 5.39,
-        "cashPostedTime": "2026-12-16T03:00:57.397Z",
+        "cashPostedTime": "2026-12-16T05:58:18.881Z",
         "credit": 5.49,
-        "creditPostedTime": "2026-12-16T03:00:57.412Z",
+        "creditPostedTime": "2026-12-16T05:58:18.913Z",
         "bestPrice": 5.39
       }
     ]
   },
-  "fingerprint": "75bfd94aa8c126d5af5066962fa2eba8c0223926e899fbc12f7947dd6e30717e"
+  "fingerprint": "87cab6a65a050b4c134dd8a5d376875a013e5fe2ce8c0b4f1c18a71e7b550d8f"
 }
