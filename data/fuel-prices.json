@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-16T15:20:07.671Z",
+  "generatedAt": "2026-12-16T23:00:57.033Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -29,9 +29,9 @@
         "ratingsCount": 15,
         "priceUnit": "dollars_per_gallon",
         "cash": 2.99,
-        "cashPostedTime": "2026-12-16T02:59:31.893Z",
+        "cashPostedTime": "2026-12-16T19:15:51.796Z",
         "credit": 2.99,
-        "creditPostedTime": "2026-12-15T03:17:40.518Z",
+        "creditPostedTime": "2026-12-16T19:15:51.796Z",
         "bestPrice": 2.99
       }
     ]
@@ -106,10 +106,10 @@
         "starRating": 4,
         "ratingsCount": 135,
         "priceUnit": "dollars_per_gallon",
-        "cash": 4.39,
-        "cashPostedTime": "2026-12-14T17:52:11.181Z",
-        "credit": 4.49,
-        "creditPostedTime": "2026-12-14T17:52:11.291Z",
+        "cash": null,
+        "cashPostedTime": null,
+        "credit": 4.39,
+        "creditPostedTime": "2026-12-16T20:05:26.757Z",
         "bestPrice": 4.39
       },
       {
@@ -505,5 +505,5 @@
       }
     ]
   },
-  "fingerprint": "87cab6a65a050b4c134dd8a5d376875a013e5fe2ce8c0b4f1c18a71e7b550d8f"
+  "fingerprint": "79e9974d7ceed3e1e487ba7eb1019bd189cbe15d8afaa2cfbce1d4f067f0a17d"
 }
