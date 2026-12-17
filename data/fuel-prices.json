@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-17T15:02:17.115Z",
+  "generatedAt": "2026-12-17T20:32:25.823Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -38,34 +38,11 @@
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 22,
-    "avg": 4.625,
-    "min": 4.19,
+    "count": 21,
+    "avg": 4.645,
+    "min": 4.29,
     "max": 5.39,
     "stations": [
-      {
-        "id": "102162",
-        "name": "CITGO",
-        "address": {
-          "line1": "15500 MICHIGAN AVE",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4.2,
-        "ratingsCount": 269,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.19,
-        "cashPostedTime": "2026-12-15T19:47:04.810Z",
-        "credit": 4.29,
-        "creditPostedTime": "2026-12-15T19:47:04.904Z",
-        "bestPrice": 4.19
-      },
       {
         "id": "109274",
         "name": "Marathon",
@@ -224,7 +201,7 @@
         "cash": null,
         "cashPostedTime": null,
         "credit": 4.49,
-        "creditPostedTime": "2026-12-17T13:33:38.297Z",
+        "creditPostedTime": "2026-12-17T20:15:42.552Z",
         "bestPrice": 4.49
       },
       {
@@ -551,5 +528,5 @@
       }
     ]
   },
-  "fingerprint": "8bcff9671b508260ef444ed4a2a69fdc8bc2095f1b899b168649dcb3598d80d4"
+  "fingerprint": "13e42b466414c95ca75d56484e3717ed7ad6d9575c8f28d6418c62ac63b501b3"
 }
