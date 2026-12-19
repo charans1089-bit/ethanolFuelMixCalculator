@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-19T05:01:18.038Z",
+  "generatedAt": "2026-12-19T14:04:59.688Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -38,8 +38,8 @@
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 22,
-    "avg": 4.661,
+    "count": 21,
+    "avg": 4.636,
     "min": 4.29,
     "max": 5.59,
     "stations": [
@@ -504,29 +504,6 @@
         "bestPrice": 5.09
       },
       {
-        "id": "110303",
-        "name": "Amoco",
-        "address": {
-          "line1": "6200 GREENFIELD RD",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 3.8,
-        "ratingsCount": 14,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 5.19,
-        "cashPostedTime": "2026-12-17T02:59:21.470Z",
-        "credit": null,
-        "creditPostedTime": null,
-        "bestPrice": 5.19
-      },
-      {
         "id": "74102",
         "name": "BP",
         "address": {
@@ -551,5 +528,5 @@
       }
     ]
   },
-  "fingerprint": "2e6fa273ac1965ccb4796ad04ca0b9d998e9aba69f9b17784dfd3f2bf2f7379e"
+  "fingerprint": "787c48118ea13a278d43ee79e56fe990472c148f663fe77d53fc5a99744d4715"
 }
