@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-19T14:04:59.688Z",
+  "generatedAt": "2026-12-19T19:47:57.903Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -38,11 +38,34 @@
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 21,
-    "avg": 4.636,
-    "min": 4.29,
+    "count": 23,
+    "avg": 4.64,
+    "min": 4.19,
     "max": 5.59,
     "stations": [
+      {
+        "id": "45079",
+        "name": "CITGO",
+        "address": {
+          "line1": "22096 MICHIGAN AVE",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48124"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.2,
+        "ratingsCount": 660,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.19,
+        "cashPostedTime": "2026-12-19T17:21:34.881Z",
+        "credit": 4.29,
+        "creditPostedTime": "2026-12-19T17:21:34.974Z",
+        "bestPrice": 4.19
+      },
       {
         "id": "108613",
         "name": "Exxon",
@@ -316,7 +339,7 @@
         "cash": null,
         "cashPostedTime": null,
         "credit": 4.49,
-        "creditPostedTime": "2026-12-19T04:46:31.141Z",
+        "creditPostedTime": "2026-12-19T18:47:27.610Z",
         "bestPrice": 4.49
       },
       {
@@ -504,6 +527,29 @@
         "bestPrice": 5.09
       },
       {
+        "id": "110303",
+        "name": "Amoco",
+        "address": {
+          "line1": "6200 GREENFIELD RD",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 3.8,
+        "ratingsCount": 14,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 5.19,
+        "cashPostedTime": "2026-12-17T02:59:21.470Z",
+        "credit": null,
+        "creditPostedTime": null,
+        "bestPrice": 5.19
+      },
+      {
         "id": "74102",
         "name": "BP",
         "address": {
@@ -528,5 +574,5 @@
       }
     ]
   },
-  "fingerprint": "787c48118ea13a278d43ee79e56fe990472c148f663fe77d53fc5a99744d4715"
+  "fingerprint": "c4b3f2666aa16abe105fa993cd460c5536dc800e5796feaf23760f6b74622bf5"
 }
