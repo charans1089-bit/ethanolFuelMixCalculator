@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-21T05:27:29.253Z",
+  "generatedAt": "2026-12-21T17:52:27.003Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -38,8 +38,8 @@
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 19,
-    "avg": 4.567,
+    "count": 21,
+    "avg": 4.564,
     "min": 4.19,
     "max": 5.19,
     "stations": [
@@ -154,8 +154,31 @@
         "priceUnit": "dollars_per_gallon",
         "cash": 4.39,
         "cashPostedTime": "2026-12-20T03:00:08.318Z",
-        "credit": 4.49,
-        "creditPostedTime": "2026-12-18T03:00:29.178Z",
+        "credit": null,
+        "creditPostedTime": null,
+        "bestPrice": 4.39
+      },
+      {
+        "id": "172876",
+        "name": "Kroger",
+        "address": {
+          "line1": "23170 Michigan Ave",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48124"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.6,
+        "ratingsCount": 676,
+        "priceUnit": "dollars_per_gallon",
+        "cash": null,
+        "cashPostedTime": null,
+        "credit": 4.39,
+        "creditPostedTime": "2026-12-21T13:22:25.648Z",
         "bestPrice": 4.39
       },
       {
@@ -251,29 +274,6 @@
         "bestPrice": 4.49
       },
       {
-        "id": "109058",
-        "name": "Mobil",
-        "address": {
-          "line1": "10001 Tireman Ave",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4.1,
-        "ratingsCount": 18,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.49,
-        "cashPostedTime": "2026-12-20T02:58:51.969Z",
-        "credit": 4.59,
-        "creditPostedTime": "2026-12-20T02:58:51.984Z",
-        "bestPrice": 4.49
-      },
-      {
         "id": "99496",
         "name": "Mobil",
         "address": {
@@ -294,6 +294,29 @@
         "cashPostedTime": "2026-12-20T02:59:05.418Z",
         "credit": 4.59,
         "creditPostedTime": "2026-12-20T02:59:05.402Z",
+        "bestPrice": 4.49
+      },
+      {
+        "id": "109058",
+        "name": "Mobil",
+        "address": {
+          "line1": "10001 Tireman Ave",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.1,
+        "ratingsCount": 18,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.49,
+        "cashPostedTime": "2026-12-20T02:58:51.969Z",
+        "credit": 4.59,
+        "creditPostedTime": "2026-12-20T02:58:51.984Z",
         "bestPrice": 4.49
       },
       {
@@ -341,6 +364,29 @@
         "credit": 4.49,
         "creditPostedTime": "2026-12-21T03:22:34.940Z",
         "bestPrice": 4.49
+      },
+      {
+        "id": "110300",
+        "name": "BP",
+        "address": {
+          "line1": "10419 FORD RD",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.2,
+        "ratingsCount": 4,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.69,
+        "cashPostedTime": "2026-12-18T13:53:25.286Z",
+        "credit": 4.79,
+        "creditPostedTime": "2026-12-18T13:53:25.301Z",
+        "bestPrice": 4.69
       },
       {
         "id": "70578",
@@ -482,5 +528,5 @@
       }
     ]
   },
-  "fingerprint": "e0ba46f7ee5aede4c6ef13d80856d9ee49e3bbdf5d52ac0603ba1dbcd97738ab"
+  "fingerprint": "20ddc6470c3c080bbbab8852b2f97fc4b8618ebcee18ca14279d77ea20d1ea7f"
 }
