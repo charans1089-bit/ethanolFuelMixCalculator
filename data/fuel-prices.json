@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-23T11:25:17.741Z",
+  "generatedAt": "2026-12-23T18:57:30.916Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -39,8 +39,8 @@
   "premium93": {
     "fuelCode": 3,
     "count": 24,
-    "avg": 4.701,
-    "min": 4.29,
+    "avg": 4.688,
+    "min": 4.19,
     "max": 5.59,
     "stations": [
       {
@@ -60,11 +60,11 @@
         "starRating": 4.2,
         "ratingsCount": 660,
         "priceUnit": "dollars_per_gallon",
-        "cash": 4.29,
-        "cashPostedTime": "2026-12-23T03:00:41.383Z",
-        "credit": null,
-        "creditPostedTime": null,
-        "bestPrice": 4.29
+        "cash": 4.19,
+        "cashPostedTime": "2026-12-23T14:58:05.975Z",
+        "credit": 4.29,
+        "creditPostedTime": "2026-12-23T14:58:05.986Z",
+        "bestPrice": 4.19
       },
       {
         "id": "94021",
@@ -107,7 +107,7 @@
         "ratingsCount": 29,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.39,
-        "cashPostedTime": "2026-12-23T02:59:11.335Z",
+        "cashPostedTime": "2026-12-23T14:13:22.209Z",
         "credit": null,
         "creditPostedTime": null,
         "bestPrice": 4.39
@@ -182,29 +182,6 @@
         "bestPrice": 4.49
       },
       {
-        "id": "109058",
-        "name": "Mobil",
-        "address": {
-          "line1": "10001 Tireman Ave",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4.1,
-        "ratingsCount": 18,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.49,
-        "cashPostedTime": "2026-12-23T02:58:42.449Z",
-        "credit": 4.69,
-        "creditPostedTime": "2026-12-23T02:58:42.464Z",
-        "bestPrice": 4.49
-      },
-      {
         "id": "109064",
         "name": "Mobil",
         "address": {
@@ -225,6 +202,29 @@
         "cashPostedTime": "2026-12-23T02:58:45.633Z",
         "credit": 4.49,
         "creditPostedTime": "2026-12-23T02:58:45.602Z",
+        "bestPrice": 4.49
+      },
+      {
+        "id": "109058",
+        "name": "Mobil",
+        "address": {
+          "line1": "10001 Tireman Ave",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.1,
+        "ratingsCount": 18,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.49,
+        "cashPostedTime": "2026-12-23T02:58:42.449Z",
+        "credit": 4.69,
+        "creditPostedTime": "2026-12-23T02:58:42.464Z",
         "bestPrice": 4.49
       },
       {
@@ -362,7 +362,7 @@
         "cash": null,
         "cashPostedTime": null,
         "credit": 4.69,
-        "creditPostedTime": "2026-12-22T21:54:12.227Z",
+        "creditPostedTime": "2026-12-23T13:25:33.046Z",
         "bestPrice": 4.69
       },
       {
@@ -386,6 +386,29 @@
         "cashPostedTime": "2026-12-22T02:59:08.585Z",
         "credit": 4.69,
         "creditPostedTime": "2026-12-23T02:58:33.937Z",
+        "bestPrice": 4.69
+      },
+      {
+        "id": "3309",
+        "name": "Speedway",
+        "address": {
+          "line1": "20180 Outer Dr",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48124-2647"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4,
+        "ratingsCount": 153,
+        "priceUnit": "dollars_per_gallon",
+        "cash": null,
+        "cashPostedTime": null,
+        "credit": 4.69,
+        "creditPostedTime": "2026-12-23T17:21:13.215Z",
         "bestPrice": 4.69
       },
       {
@@ -452,9 +475,9 @@
         "ratingsCount": 293,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.89,
-        "cashPostedTime": "2026-12-22T17:30:59.653Z",
+        "cashPostedTime": "2026-12-23T14:14:13.560Z",
         "credit": 4.99,
-        "creditPostedTime": "2026-12-22T17:30:59.669Z",
+        "creditPostedTime": "2026-12-23T14:14:13.560Z",
         "bestPrice": 4.89
       },
       {
@@ -501,29 +524,6 @@
         "cashPostedTime": "2026-12-23T02:59:27.330Z",
         "credit": 4.99,
         "creditPostedTime": "2026-12-23T02:59:27.311Z",
-        "bestPrice": 4.89
-      },
-      {
-        "id": "3309",
-        "name": "Speedway",
-        "address": {
-          "line1": "20180 Outer Dr",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48124-2647"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4,
-        "ratingsCount": 153,
-        "priceUnit": "dollars_per_gallon",
-        "cash": null,
-        "cashPostedTime": null,
-        "credit": 4.89,
-        "creditPostedTime": "2026-12-22T15:01:20.455Z",
         "bestPrice": 4.89
       },
       {
@@ -597,5 +597,5 @@
       }
     ]
   },
-  "fingerprint": "42c6dc7e04d4c22c81b2434d61d3d33460967a39c7deacefc8ff31129afc6e12"
+  "fingerprint": "acc7e6123a40c752686a504092f0940342eac1dd97d0516ece1247244ccabe1e"
 }
