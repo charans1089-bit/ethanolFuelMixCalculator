@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-24T06:10:42.938Z",
+  "generatedAt": "2026-12-24T15:39:37.275Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -228,29 +228,6 @@
         "bestPrice": 4.49
       },
       {
-        "id": "99496",
-        "name": "Mobil",
-        "address": {
-          "line1": "7954 Greenfield Rd",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126-1061"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4.2,
-        "ratingsCount": 52,
-        "priceUnit": "dollars_per_gallon",
-        "cash": null,
-        "cashPostedTime": null,
-        "credit": 4.59,
-        "creditPostedTime": "2026-12-24T03:06:21.064Z",
-        "bestPrice": 4.59
-      },
-      {
         "id": "109058",
         "name": "Mobil",
         "address": {
@@ -271,6 +248,29 @@
         "cashPostedTime": "2026-12-24T03:06:06.404Z",
         "credit": 4.69,
         "creditPostedTime": "2026-12-24T03:06:06.451Z",
+        "bestPrice": 4.59
+      },
+      {
+        "id": "99496",
+        "name": "Mobil",
+        "address": {
+          "line1": "7954 Greenfield Rd",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126-1061"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.2,
+        "ratingsCount": 52,
+        "priceUnit": "dollars_per_gallon",
+        "cash": null,
+        "cashPostedTime": null,
+        "credit": 4.59,
+        "creditPostedTime": "2026-12-24T03:06:21.064Z",
         "bestPrice": 4.59
       },
       {
@@ -620,5 +620,5 @@
       }
     ]
   },
-  "fingerprint": "a5778adc53ce36b4d6ada18033aa610baa6872c7df7a13304b627119b093ed42"
+  "fingerprint": "94765ee436d98895f54edb2df6de08a4f512b22f1248475ff110440f6fdfaede"
 }
