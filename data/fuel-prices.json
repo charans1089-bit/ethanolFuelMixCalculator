@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-24T21:15:51.312Z",
+  "generatedAt": "2026-12-25T05:52:36.830Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -29,7 +29,7 @@
         "ratingsCount": 15,
         "priceUnit": "dollars_per_gallon",
         "cash": 2.99,
-        "cashPostedTime": "2026-12-24T03:05:48.019Z",
+        "cashPostedTime": "2026-12-25T02:59:11.602Z",
         "credit": 2.99,
         "creditPostedTime": "2026-12-24T03:05:48.029Z",
         "bestPrice": 2.99
@@ -38,9 +38,9 @@
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 23,
-    "avg": 4.716,
-    "min": 4.19,
+    "count": 22,
+    "avg": 4.702,
+    "min": 4.29,
     "max": 5.59,
     "stations": [
       {
@@ -60,11 +60,11 @@
         "starRating": 4.2,
         "ratingsCount": 660,
         "priceUnit": "dollars_per_gallon",
-        "cash": 4.19,
-        "cashPostedTime": "2026-12-23T14:58:05.975Z",
+        "cash": 4.29,
+        "cashPostedTime": "2026-12-25T03:02:12.232Z",
         "credit": 4.29,
-        "creditPostedTime": "2026-12-23T14:58:05.986Z",
-        "bestPrice": 4.19
+        "creditPostedTime": "2026-12-25T03:02:12.232Z",
+        "bestPrice": 4.29
       },
       {
         "id": "86112",
@@ -84,7 +84,7 @@
         "ratingsCount": 29,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.39,
-        "cashPostedTime": "2026-12-23T14:13:22.209Z",
+        "cashPostedTime": "2026-12-25T03:00:03.893Z",
         "credit": null,
         "creditPostedTime": null,
         "bestPrice": 4.39
@@ -109,7 +109,7 @@
         "cash": null,
         "cashPostedTime": null,
         "credit": 4.39,
-        "creditPostedTime": "2026-12-23T02:59:16.085Z",
+        "creditPostedTime": "2026-12-25T02:59:48.424Z",
         "bestPrice": 4.39
       },
       {
@@ -130,9 +130,9 @@
         "ratingsCount": 247,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.49,
-        "cashPostedTime": "2026-12-24T03:07:31.040Z",
-        "credit": null,
-        "creditPostedTime": null,
+        "cashPostedTime": "2026-12-25T03:00:54.380Z",
+        "credit": 4.59,
+        "creditPostedTime": "2026-12-25T03:00:54.395Z",
         "bestPrice": 4.49
       },
       {
@@ -153,32 +153,32 @@
         "ratingsCount": 18,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.49,
-        "cashPostedTime": "2026-12-24T03:05:53.478Z",
+        "cashPostedTime": "2026-12-25T02:59:12.222Z",
         "credit": 4.59,
-        "creditPostedTime": "2026-12-24T03:05:53.412Z",
+        "creditPostedTime": "2026-12-25T02:59:12.175Z",
         "bestPrice": 4.49
       },
       {
-        "id": "94023",
+        "id": "109274",
         "name": "Marathon",
         "address": {
-          "line1": "3544 Pelham St",
+          "line1": "14243 Ford Rd",
           "line2": "",
           "city": "Dearborn",
           "region": "MI",
-          "postalCode": "48124"
+          "postalCode": "48126-3148"
         },
         "distance": null,
         "distanceUnit": null,
         "latitude": null,
         "longitude": null,
-        "starRating": 4.1,
-        "ratingsCount": 151,
+        "starRating": 3.5,
+        "ratingsCount": 14,
         "priceUnit": "dollars_per_gallon",
-        "cash": 4.49,
-        "cashPostedTime": "2026-12-21T05:24:16.858Z",
-        "credit": 4.59,
-        "creditPostedTime": "2026-12-23T02:58:51.225Z",
+        "cash": null,
+        "cashPostedTime": null,
+        "credit": 4.49,
+        "creditPostedTime": "2026-12-25T02:59:08.468Z",
         "bestPrice": 4.49
       },
       {
@@ -198,34 +198,34 @@
         "starRating": 3.7,
         "ratingsCount": 29,
         "priceUnit": "dollars_per_gallon",
-        "cash": 4.49,
-        "cashPostedTime": "2026-12-24T03:05:54.211Z",
+        "cash": 4.59,
+        "cashPostedTime": "2026-12-25T02:59:05.990Z",
         "credit": 4.49,
         "creditPostedTime": "2026-12-24T03:05:54.164Z",
         "bestPrice": 4.49
       },
       {
-        "id": "108616",
-        "name": "Shell",
+        "id": "94023",
+        "name": "Marathon",
         "address": {
-          "line1": "6650 Schaefer Rd",
+          "line1": "3544 Pelham St",
           "line2": "",
           "city": "Dearborn",
           "region": "MI",
-          "postalCode": "48126-4502"
+          "postalCode": "48124"
         },
         "distance": null,
         "distanceUnit": null,
         "latitude": null,
         "longitude": null,
-        "starRating": 3.2,
-        "ratingsCount": 12,
+        "starRating": 4.1,
+        "ratingsCount": 151,
         "priceUnit": "dollars_per_gallon",
-        "cash": 4.49,
-        "cashPostedTime": "2026-12-24T03:05:53.938Z",
-        "credit": 4.89,
-        "creditPostedTime": "2026-12-24T03:05:53.907Z",
-        "bestPrice": 4.49
+        "cash": null,
+        "cashPostedTime": null,
+        "credit": 4.59,
+        "creditPostedTime": "2026-12-25T02:59:36.695Z",
+        "bestPrice": 4.59
       },
       {
         "id": "109058",
@@ -245,9 +245,9 @@
         "ratingsCount": 18,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.59,
-        "cashPostedTime": "2026-12-24T03:06:06.404Z",
+        "cashPostedTime": "2026-12-25T02:59:10.960Z",
         "credit": 4.69,
-        "creditPostedTime": "2026-12-24T03:06:06.451Z",
+        "creditPostedTime": "2026-12-25T02:59:10.941Z",
         "bestPrice": 4.59
       },
       {
@@ -267,34 +267,34 @@
         "starRating": 4.2,
         "ratingsCount": 52,
         "priceUnit": "dollars_per_gallon",
-        "cash": null,
-        "cashPostedTime": null,
-        "credit": 4.59,
-        "creditPostedTime": "2026-12-24T03:06:21.064Z",
+        "cash": 4.59,
+        "cashPostedTime": "2026-12-25T02:59:26.584Z",
+        "credit": 4.69,
+        "creditPostedTime": "2026-12-25T02:59:26.678Z",
         "bestPrice": 4.59
       },
       {
-        "id": "110300",
-        "name": "BP",
+        "id": "108616",
+        "name": "Shell",
         "address": {
-          "line1": "10419 FORD RD",
+          "line1": "6650 Schaefer Rd",
           "line2": "",
           "city": "Dearborn",
           "region": "MI",
-          "postalCode": "48126"
+          "postalCode": "48126-4502"
         },
         "distance": null,
         "distanceUnit": null,
         "latitude": null,
         "longitude": null,
-        "starRating": 4.2,
-        "ratingsCount": 4,
+        "starRating": 3.2,
+        "ratingsCount": 12,
         "priceUnit": "dollars_per_gallon",
-        "cash": 4.69,
-        "cashPostedTime": "2026-12-24T03:06:00.894Z",
-        "credit": null,
-        "creditPostedTime": null,
-        "bestPrice": 4.69
+        "cash": 4.59,
+        "cashPostedTime": "2026-12-25T02:59:10.883Z",
+        "credit": 4.89,
+        "creditPostedTime": "2026-12-24T03:05:53.907Z",
+        "bestPrice": 4.59
       },
       {
         "id": "172876",
@@ -315,8 +315,54 @@
         "priceUnit": "dollars_per_gallon",
         "cash": null,
         "cashPostedTime": null,
-        "credit": 4.69,
-        "creditPostedTime": "2026-12-23T20:30:29.034Z",
+        "credit": 4.65,
+        "creditPostedTime": "2026-12-24T23:47:59.501Z",
+        "bestPrice": 4.65
+      },
+      {
+        "id": "110300",
+        "name": "BP",
+        "address": {
+          "line1": "10419 FORD RD",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.2,
+        "ratingsCount": 4,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.69,
+        "cashPostedTime": "2026-12-25T02:58:50.441Z",
+        "credit": null,
+        "creditPostedTime": null,
+        "bestPrice": 4.69
+      },
+      {
+        "id": "98820",
+        "name": "Mobil",
+        "address": {
+          "line1": "10000 Ford Rd",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126-3329"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 3.6,
+        "ratingsCount": 21,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.69,
+        "cashPostedTime": "2026-12-25T02:59:32.900Z",
+        "credit": 4.79,
+        "creditPostedTime": "2026-12-25T02:59:32.978Z",
         "bestPrice": 4.69
       },
       {
@@ -336,10 +382,10 @@
         "starRating": 4.2,
         "ratingsCount": 15,
         "priceUnit": "dollars_per_gallon",
-        "cash": null,
-        "cashPostedTime": null,
+        "cash": 4.69,
+        "cashPostedTime": "2026-12-25T02:59:11.430Z",
         "credit": 4.69,
-        "creditPostedTime": "2026-12-24T03:05:48.045Z",
+        "creditPostedTime": "2026-12-25T02:59:11.430Z",
         "bestPrice": 4.69
       },
       {
@@ -366,75 +412,6 @@
         "bestPrice": 4.69
       },
       {
-        "id": "81117",
-        "name": "Amoco",
-        "address": {
-          "line1": "23785 Michigan Ave",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48124"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4.5,
-        "ratingsCount": 232,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.79,
-        "cashPostedTime": "2026-12-23T02:59:17.297Z",
-        "credit": null,
-        "creditPostedTime": null,
-        "bestPrice": 4.79
-      },
-      {
-        "id": "71408",
-        "name": "BP",
-        "address": {
-          "line1": "10001 MICHIGAN AVE",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 3.9,
-        "ratingsCount": 157,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.79,
-        "cashPostedTime": "2026-12-24T03:07:27.267Z",
-        "credit": null,
-        "creditPostedTime": null,
-        "bestPrice": 4.79
-      },
-      {
-        "id": "98820",
-        "name": "Mobil",
-        "address": {
-          "line1": "10000 Ford Rd",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126-3329"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 3.6,
-        "ratingsCount": 21,
-        "priceUnit": "dollars_per_gallon",
-        "cash": null,
-        "cashPostedTime": null,
-        "credit": 4.79,
-        "creditPostedTime": "2026-12-24T03:06:21.133Z",
-        "bestPrice": 4.79
-      },
-      {
         "id": "94016",
         "name": "Amoco",
         "address": {
@@ -458,6 +435,29 @@
         "bestPrice": 4.89
       },
       {
+        "id": "71408",
+        "name": "BP",
+        "address": {
+          "line1": "10001 MICHIGAN AVE",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 3.9,
+        "ratingsCount": 157,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.89,
+        "cashPostedTime": "2026-12-25T03:00:39.476Z",
+        "credit": null,
+        "creditPostedTime": null,
+        "bestPrice": 4.89
+      },
+      {
         "id": "84078",
         "name": "Shell",
         "address": {
@@ -477,31 +477,8 @@
         "cash": 4.89,
         "cashPostedTime": "2026-12-24T03:06:54.488Z",
         "credit": 4.99,
-        "creditPostedTime": "2026-12-24T03:06:54.503Z",
+        "creditPostedTime": "2026-12-25T03:00:09.031Z",
         "bestPrice": 4.89
-      },
-      {
-        "id": "39447",
-        "name": "Mobil",
-        "address": {
-          "line1": "3300 Greenfield Rd",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48120-1213"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 3.2,
-        "ratingsCount": 51,
-        "priceUnit": "dollars_per_gallon",
-        "cash": null,
-        "cashPostedTime": null,
-        "credit": 4.99,
-        "creditPostedTime": "2026-12-22T21:39:53.363Z",
-        "bestPrice": 4.99
       },
       {
         "id": "110303",
@@ -521,7 +498,7 @@
         "ratingsCount": 14,
         "priceUnit": "dollars_per_gallon",
         "cash": 5.19,
-        "cashPostedTime": "2026-12-23T23:31:01.742Z",
+        "cashPostedTime": "2026-12-25T02:58:54.862Z",
         "credit": 5.29,
         "creditPostedTime": "2026-12-23T23:31:01.836Z",
         "bestPrice": 5.19
@@ -574,5 +551,5 @@
       }
     ]
   },
-  "fingerprint": "9574837bb02839664fae0d990be06c6c0ee94f2b1ff6f02141e5de49a9f35bab"
+  "fingerprint": "bb622a184d358e659f03f909dea7db08112deeea13dbce38ca4d913264668797"
 }
