@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-26T05:45:14.983Z",
+  "generatedAt": "2026-12-26T20:05:42.866Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -228,29 +228,6 @@
         "bestPrice": 4.59
       },
       {
-        "id": "109064",
-        "name": "Mobil",
-        "address": {
-          "line1": "13551 W Warren Ave",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126-1418"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 3.7,
-        "ratingsCount": 29,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.59,
-        "cashPostedTime": "2026-12-26T03:06:08.642Z",
-        "credit": 4.59,
-        "creditPostedTime": "2026-12-26T03:06:08.611Z",
-        "bestPrice": 4.59
-      },
-      {
         "id": "99496",
         "name": "Mobil",
         "address": {
@@ -271,6 +248,29 @@
         "cashPostedTime": "2026-12-26T03:06:21.162Z",
         "credit": 4.69,
         "creditPostedTime": "2026-12-25T02:59:26.678Z",
+        "bestPrice": 4.59
+      },
+      {
+        "id": "109064",
+        "name": "Mobil",
+        "address": {
+          "line1": "13551 W Warren Ave",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126-1418"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 3.7,
+        "ratingsCount": 29,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.59,
+        "cashPostedTime": "2026-12-26T03:06:08.642Z",
+        "credit": 4.59,
+        "creditPostedTime": "2026-12-26T03:06:08.611Z",
         "bestPrice": 4.59
       },
       {
@@ -475,7 +475,7 @@
         "ratingsCount": 157,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.89,
-        "cashPostedTime": "2026-12-25T03:00:39.476Z",
+        "cashPostedTime": "2026-12-26T16:41:08.946Z",
         "credit": null,
         "creditPostedTime": null,
         "bestPrice": 4.89
@@ -528,5 +528,5 @@
       }
     ]
   },
-  "fingerprint": "bd34d8f47c3b912bac5f9a5f26ff83641f1b0d9c6718385a0bbdc6c0962ab19c"
+  "fingerprint": "92f20ed3a2349a0ec2d80732d1d22a58e95c77c22633ebdbe85f35d9c206a895"
 }
