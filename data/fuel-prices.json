@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-26T20:05:42.866Z",
+  "generatedAt": "2026-12-26T23:38:13.543Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -205,29 +205,6 @@
         "bestPrice": 4.59
       },
       {
-        "id": "109058",
-        "name": "Mobil",
-        "address": {
-          "line1": "10001 Tireman Ave",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4.1,
-        "ratingsCount": 18,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.59,
-        "cashPostedTime": "2026-12-26T03:05:22.978Z",
-        "credit": 4.69,
-        "creditPostedTime": "2026-12-26T03:05:22.963Z",
-        "bestPrice": 4.59
-      },
-      {
         "id": "99496",
         "name": "Mobil",
         "address": {
@@ -271,6 +248,29 @@
         "cashPostedTime": "2026-12-26T03:06:08.642Z",
         "credit": 4.59,
         "creditPostedTime": "2026-12-26T03:06:08.611Z",
+        "bestPrice": 4.59
+      },
+      {
+        "id": "109058",
+        "name": "Mobil",
+        "address": {
+          "line1": "10001 Tireman Ave",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.1,
+        "ratingsCount": 18,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.59,
+        "cashPostedTime": "2026-12-26T03:05:22.978Z",
+        "credit": 4.69,
+        "creditPostedTime": "2026-12-26T03:05:22.963Z",
         "bestPrice": 4.59
       },
       {
@@ -528,5 +528,5 @@
       }
     ]
   },
-  "fingerprint": "92f20ed3a2349a0ec2d80732d1d22a58e95c77c22633ebdbe85f35d9c206a895"
+  "fingerprint": "742b043d373d36d0ba0db8d7ea186a261bc9540d0dab28cf0e2cc327a1439d97"
 }
