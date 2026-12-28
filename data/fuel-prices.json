@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-28T06:13:11.457Z",
+  "generatedAt": "2026-12-28T18:57:23.091Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -29,17 +29,17 @@
         "ratingsCount": 15,
         "priceUnit": "dollars_per_gallon",
         "cash": 2.99,
-        "cashPostedTime": "2026-12-28T02:59:44.390Z",
+        "cashPostedTime": "2026-12-28T15:32:13.083Z",
         "credit": 2.99,
-        "creditPostedTime": "2026-12-28T02:59:44.468Z",
+        "creditPostedTime": "2026-12-28T15:32:13.098Z",
         "bestPrice": 2.99
       }
     ]
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 19,
-    "avg": 4.643,
+    "count": 20,
+    "avg": 4.628,
     "min": 4.29,
     "max": 5.09,
     "stations": [
@@ -84,9 +84,9 @@
         "ratingsCount": 75,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.29,
-        "cashPostedTime": "2026-12-27T21:00:20.816Z",
+        "cashPostedTime": "2026-12-28T07:05:54.342Z",
         "credit": 4.39,
-        "creditPostedTime": "2026-12-27T21:00:20.894Z",
+        "creditPostedTime": "2026-12-28T07:05:54.452Z",
         "bestPrice": 4.29
       },
       {
@@ -156,6 +156,29 @@
         "cashPostedTime": "2026-12-28T02:59:45.062Z",
         "credit": 4.59,
         "creditPostedTime": "2026-12-28T02:59:44.977Z",
+        "bestPrice": 4.49
+      },
+      {
+        "id": "94023",
+        "name": "Marathon",
+        "address": {
+          "line1": "3544 Pelham St",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48124"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.1,
+        "ratingsCount": 151,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.49,
+        "cashPostedTime": "2026-12-28T07:04:54.230Z",
+        "credit": 4.59,
+        "creditPostedTime": "2026-12-28T07:04:54.293Z",
         "bestPrice": 4.49
       },
       {
@@ -274,6 +297,29 @@
         "bestPrice": 4.59
       },
       {
+        "id": "172876",
+        "name": "Kroger",
+        "address": {
+          "line1": "23170 Michigan Ave",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48124"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.6,
+        "ratingsCount": 676,
+        "priceUnit": "dollars_per_gallon",
+        "cash": null,
+        "cashPostedTime": null,
+        "credit": 4.65,
+        "creditPostedTime": "2026-12-28T13:24:14.291Z",
+        "bestPrice": 4.65
+      },
+      {
         "id": "110300",
         "name": "BP",
         "address": {
@@ -314,9 +360,9 @@
         "ratingsCount": 21,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.69,
-        "cashPostedTime": "2026-12-26T03:06:06.764Z",
+        "cashPostedTime": "2026-12-28T15:30:12.048Z",
         "credit": 4.79,
-        "creditPostedTime": "2026-12-27T02:59:32.847Z",
+        "creditPostedTime": "2026-12-28T15:30:12.142Z",
         "bestPrice": 4.69
       },
       {
@@ -364,29 +410,6 @@
         "credit": 4.69,
         "creditPostedTime": "2026-12-27T20:59:10.636Z",
         "bestPrice": 4.69
-      },
-      {
-        "id": "81117",
-        "name": "Amoco",
-        "address": {
-          "line1": "23785 Michigan Ave",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48124"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4.5,
-        "ratingsCount": 232,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.79,
-        "cashPostedTime": "2026-12-26T03:07:19.039Z",
-        "credit": null,
-        "creditPostedTime": null,
-        "bestPrice": 4.79
       },
       {
         "id": "71408",
@@ -482,5 +505,5 @@
       }
     ]
   },
-  "fingerprint": "a9925a6dc9b7560f0bdf69a6c267422b5db3b7b78d2850e074e7566bfd7f9248"
+  "fingerprint": "277865e37b97b1f0b41851635c26099570293867ad87d21a9e37a163b8e90694"
 }
