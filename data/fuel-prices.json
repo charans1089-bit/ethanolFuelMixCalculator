@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-30T16:01:17.898Z",
+  "generatedAt": "2026-12-30T22:01:27.180Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -251,29 +251,6 @@
         "bestPrice": 4.59
       },
       {
-        "id": "109064",
-        "name": "Mobil",
-        "address": {
-          "line1": "13551 W Warren Ave",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126-1418"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 3.7,
-        "ratingsCount": 29,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.59,
-        "cashPostedTime": "2026-12-30T03:02:04.895Z",
-        "credit": 4.59,
-        "creditPostedTime": "2026-12-30T03:02:04.879Z",
-        "bestPrice": 4.59
-      },
-      {
         "id": "99496",
         "name": "Mobil",
         "address": {
@@ -294,6 +271,29 @@
         "cashPostedTime": "2026-12-30T03:02:14.838Z",
         "credit": 4.69,
         "creditPostedTime": "2026-12-29T03:02:29.632Z",
+        "bestPrice": 4.59
+      },
+      {
+        "id": "109064",
+        "name": "Mobil",
+        "address": {
+          "line1": "13551 W Warren Ave",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126-1418"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 3.7,
+        "ratingsCount": 29,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.59,
+        "cashPostedTime": "2026-12-30T03:02:04.895Z",
+        "credit": 4.59,
+        "creditPostedTime": "2026-12-30T03:02:04.879Z",
         "bestPrice": 4.59
       },
       {
@@ -482,5 +482,5 @@
       }
     ]
   },
-  "fingerprint": "12b6b1b3800b602d7dc81883d2cf0d706a1e246ffe6c980072bcebae5e17f112"
+  "fingerprint": "c95f211dfd85c5bc43be473137a717eb619bf9ca26953414923389972b428f3b"
 }
