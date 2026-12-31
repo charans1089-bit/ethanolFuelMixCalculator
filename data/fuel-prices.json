@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2026-12-31T06:08:48.877Z",
+  "generatedAt": "2026-12-31T16:20:49.772Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -38,10 +38,10 @@
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 19,
-    "avg": 4.611,
+    "count": 20,
+    "avg": 4.635,
     "min": 4.29,
-    "max": 4.99,
+    "max": 5.09,
     "stations": [
       {
         "id": "45079",
@@ -132,7 +132,7 @@
         "cash": null,
         "cashPostedTime": null,
         "credit": 4.49,
-        "creditPostedTime": "2026-12-30T13:22:50.629Z",
+        "creditPostedTime": "2026-12-31T13:25:44.714Z",
         "bestPrice": 4.49
       },
       {
@@ -228,6 +228,29 @@
         "bestPrice": 4.59
       },
       {
+        "id": "109058",
+        "name": "Mobil",
+        "address": {
+          "line1": "10001 Tireman Ave",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48126"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.1,
+        "ratingsCount": 18,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.59,
+        "cashPostedTime": "2026-12-31T02:58:56.462Z",
+        "credit": 4.69,
+        "creditPostedTime": "2026-12-31T02:58:56.491Z",
+        "bestPrice": 4.59
+      },
+      {
         "id": "109064",
         "name": "Mobil",
         "address": {
@@ -271,29 +294,6 @@
         "cashPostedTime": "2026-12-30T03:02:14.838Z",
         "credit": 4.69,
         "creditPostedTime": "2026-12-31T02:59:14.450Z",
-        "bestPrice": 4.59
-      },
-      {
-        "id": "109058",
-        "name": "Mobil",
-        "address": {
-          "line1": "10001 Tireman Ave",
-          "line2": "",
-          "city": "Dearborn",
-          "region": "MI",
-          "postalCode": "48126"
-        },
-        "distance": null,
-        "distanceUnit": null,
-        "latitude": null,
-        "longitude": null,
-        "starRating": 4.1,
-        "ratingsCount": 18,
-        "priceUnit": "dollars_per_gallon",
-        "cash": 4.59,
-        "cashPostedTime": "2026-12-31T02:58:56.462Z",
-        "credit": 4.69,
-        "creditPostedTime": "2026-12-31T02:58:56.491Z",
         "bestPrice": 4.59
       },
       {
@@ -479,8 +479,31 @@
         "credit": 4.99,
         "creditPostedTime": "2026-12-31T03:00:01.101Z",
         "bestPrice": 4.99
+      },
+      {
+        "id": "83820",
+        "name": "Mobil",
+        "address": {
+          "line1": "22600 Michigan Ave",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48124-2116"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.6,
+        "ratingsCount": 145,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 5.09,
+        "cashPostedTime": "2026-12-29T03:03:18.812Z",
+        "credit": 5.19,
+        "creditPostedTime": "2026-12-29T03:03:18.750Z",
+        "bestPrice": 5.09
       }
     ]
   },
-  "fingerprint": "126fba6a6ebc31b69db0291fdd45b168d576a6441334786e0485ec1dd4905cd0"
+  "fingerprint": "1880d680cae2a8622e612c04fe983d86097007a7457a9521604fa4242e34d58b"
 }
