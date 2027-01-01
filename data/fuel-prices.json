@@ -3,7 +3,7 @@
   "source": "Apify johnvc/fuelprices",
   "search": "Dearborn, MI",
   "maxAgeDays": 3,
-  "generatedAt": "2027-01-01T01:22:06.971Z",
+  "generatedAt": "2027-01-01T22:13:26.535Z",
   "e85": {
     "fuelCode": 5,
     "count": 1,
@@ -29,17 +29,17 @@
         "ratingsCount": 15,
         "priceUnit": "dollars_per_gallon",
         "cash": 2.99,
-        "cashPostedTime": "2026-12-31T02:58:53.484Z",
+        "cashPostedTime": "2027-01-01T01:53:18.494Z",
         "credit": 2.99,
-        "creditPostedTime": "2026-12-31T02:58:53.452Z",
+        "creditPostedTime": "2027-01-01T01:53:18.510Z",
         "bestPrice": 2.99
       }
     ]
   },
   "premium93": {
     "fuelCode": 3,
-    "count": 22,
-    "avg": 4.654,
+    "count": 24,
+    "avg": 4.661,
     "min": 4.29,
     "max": 5.59,
     "stations": [
@@ -63,7 +63,7 @@
         "cash": 4.29,
         "cashPostedTime": "2026-12-31T03:01:55.854Z",
         "credit": 4.29,
-        "creditPostedTime": "2026-12-31T03:01:55.854Z",
+        "creditPostedTime": "2027-01-01T03:02:05.091Z",
         "bestPrice": 4.29
       },
       {
@@ -107,7 +107,7 @@
         "ratingsCount": 29,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.39,
-        "cashPostedTime": "2026-12-31T02:59:52.299Z",
+        "cashPostedTime": "2027-01-01T19:12:50.273Z",
         "credit": null,
         "creditPostedTime": null,
         "bestPrice": 4.39
@@ -201,7 +201,30 @@
         "cash": 4.49,
         "cashPostedTime": "2026-12-31T02:59:01.995Z",
         "credit": 4.59,
-        "creditPostedTime": "2026-12-30T03:01:48.115Z",
+        "creditPostedTime": "2027-01-01T02:58:32.554Z",
+        "bestPrice": 4.49
+      },
+      {
+        "id": "83820",
+        "name": "Mobil",
+        "address": {
+          "line1": "22600 Michigan Ave",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48124-2116"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 4.6,
+        "ratingsCount": 145,
+        "priceUnit": "dollars_per_gallon",
+        "cash": 4.49,
+        "cashPostedTime": "2027-01-01T02:59:43.853Z",
+        "credit": 4.59,
+        "creditPostedTime": "2027-01-01T02:59:43.838Z",
         "bestPrice": 4.49
       },
       {
@@ -245,7 +268,7 @@
         "ratingsCount": 4,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.59,
-        "cashPostedTime": "2026-12-31T02:58:52.329Z",
+        "cashPostedTime": "2027-01-01T02:58:52.315Z",
         "credit": null,
         "creditPostedTime": null,
         "bestPrice": 4.59
@@ -270,7 +293,7 @@
         "cash": 4.59,
         "cashPostedTime": "2026-12-31T02:59:02.597Z",
         "credit": 4.59,
-        "creditPostedTime": "2026-12-30T03:01:54.871Z",
+        "creditPostedTime": "2027-01-01T02:58:41.598Z",
         "bestPrice": 4.59
       },
       {
@@ -291,9 +314,9 @@
         "ratingsCount": 18,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.59,
-        "cashPostedTime": "2026-12-31T02:58:56.462Z",
+        "cashPostedTime": "2027-01-01T02:58:36.885Z",
         "credit": 4.69,
-        "creditPostedTime": "2026-12-31T02:58:56.491Z",
+        "creditPostedTime": "2027-01-01T02:58:36.870Z",
         "bestPrice": 4.59
       },
       {
@@ -314,9 +337,9 @@
         "ratingsCount": 29,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.59,
-        "cashPostedTime": "2026-12-31T02:58:52.588Z",
+        "cashPostedTime": "2027-01-01T02:58:41.393Z",
         "credit": 4.59,
-        "creditPostedTime": "2026-12-31T02:58:52.588Z",
+        "creditPostedTime": "2027-01-01T02:58:41.378Z",
         "bestPrice": 4.59
       },
       {
@@ -360,9 +383,9 @@
         "ratingsCount": 12,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.59,
-        "cashPostedTime": "2026-12-31T02:58:51.171Z",
+        "cashPostedTime": "2027-01-01T02:58:51.272Z",
         "credit": 4.69,
-        "creditPostedTime": "2026-12-30T03:02:07.044Z",
+        "creditPostedTime": "2027-01-01T02:58:51.287Z",
         "bestPrice": 4.59
       },
       {
@@ -383,9 +406,9 @@
         "ratingsCount": 21,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.69,
-        "cashPostedTime": "2026-12-30T03:02:38.885Z",
+        "cashPostedTime": "2027-01-01T02:59:05.574Z",
         "credit": 4.79,
-        "creditPostedTime": "2026-12-30T03:02:38.916Z",
+        "creditPostedTime": "2027-01-01T02:59:05.648Z",
         "bestPrice": 4.69
       },
       {
@@ -429,7 +452,7 @@
         "ratingsCount": 157,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.79,
-        "cashPostedTime": "2026-12-31T03:00:52.485Z",
+        "cashPostedTime": "2027-01-01T16:29:13.691Z",
         "credit": null,
         "creditPostedTime": null,
         "bestPrice": 4.79
@@ -452,9 +475,9 @@
         "ratingsCount": 15,
         "priceUnit": "dollars_per_gallon",
         "cash": 4.79,
-        "cashPostedTime": "2026-12-31T02:58:53.468Z",
+        "cashPostedTime": "2027-01-01T02:58:37.151Z",
         "credit": 4.79,
-        "creditPostedTime": "2026-12-31T02:58:53.452Z",
+        "creditPostedTime": "2027-01-01T02:58:37.151Z",
         "bestPrice": 4.79
       },
       {
@@ -501,6 +524,29 @@
         "cashPostedTime": "2027-01-01T01:07:22.107Z",
         "credit": 5.09,
         "creditPostedTime": "2027-01-01T01:07:22.185Z",
+        "bestPrice": 4.99
+      },
+      {
+        "id": "39447",
+        "name": "Mobil",
+        "address": {
+          "line1": "3300 Greenfield Rd",
+          "line2": "",
+          "city": "Dearborn",
+          "region": "MI",
+          "postalCode": "48120-1213"
+        },
+        "distance": null,
+        "distanceUnit": null,
+        "latitude": null,
+        "longitude": null,
+        "starRating": 3.2,
+        "ratingsCount": 51,
+        "priceUnit": "dollars_per_gallon",
+        "cash": null,
+        "cashPostedTime": null,
+        "credit": 4.99,
+        "creditPostedTime": "2027-01-01T15:50:54.710Z",
         "bestPrice": 4.99
       },
       {
@@ -551,5 +597,5 @@
       }
     ]
   },
-  "fingerprint": "996b14878f20f5470640a26647fa2bcefc7f2e96a0803b1a0c4e3ab0b2d63d67"
+  "fingerprint": "faeb491703c2b45a9edb00953f5d62d374c367b9fde1d4e7984ef45e8b75ae05"
 }
